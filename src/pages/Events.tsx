@@ -36,134 +36,237 @@ const Events = () => {
 
   const events: Event[] = [
     {
-      id: 1,
-      title: "cricket",
-      date: "TO BE REVEALED SOON",
-      time: "TO BE REVEALED SOON ",
-      location: "Hari Nagar Sports Complex",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "The Fierce Falcons sports society is organizing Cricket Trials  for all FIRST YEAR boys and girls ON:LY",
-      fullDescription: "Welcome to the Cricket  Trials Registration – GTB4CEC This form is to register for the upcoming Cricket Trials for both Boys and Girls (1st Year Only) . Please fill in the correct details to confirm your participation.  ",
-      highlights: [],
-      image: "/images/crick.avif",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/15445E0tR4_jaXG1qc-QL29j-uCuaL49TdmkwoEgPoZc/viewform?edit_requested=true",
-      contactPerson: {
-        name: "Ayush Gupta,Dhruv Rajput ,Ankur Sachdeva",
-        role: "Club Head",
-        phone: " 852759274,91 8287500959, 8744837414",
-        email: ""
-      },
-      prizes: [""],
-      rules: [
-           " Eligibility: Men (1st Year only) and Women (all years)",
-      "  Equipment: All matches and trials will be conducted using a Leather Ball, and players must carry their own cricket kit"
-      ],
-      schedule: [
-        
-      ]
+    id: 101,
+    title: "Cricket ",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    description: "Cricket Intra Week 2026",
+    fullDescription: "Calling all cricketers! Sign up for the Intra-College Cricket Competition and take your batting and bowling talents to the next level. Whether you’re a batsman, bowler, or all-rounder, this is your opportunity to shine. Register now and be part of the action! 🏏",
+    highlights: ["To be Realeased Soon"],
+    image: "/images/crick.avif",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/P1KgdFDkdUbMMJVr5",
+    contactPerson: {
+      name: "Himanshu Adhikari",
+      role: "Club Head",
+      phone: "918860043724",
+      email: ""
     },
+  },
+    
     {
-      id: 2,
-      title: "Basketball",
-      date: "2 September 2025",
-      time: "10:00 AM Onwards ",
-      location: "Hari Nagar Sports Complex",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "The Fierce Falcons sports society is organizing Basketball Trials  for all boys and girls ",
-      fullDescription: "Welcome to the Basketball  Trials Registration – GTB4CEC This form is to register for the upcoming Basketball Trials for both Boys and Girls (1st Year Only) . Please fill in the correct details to confirm your participation.  ",
-      highlights: [],
-      image: "/images/eventbasketball.jpg",
-      category: "Traditional Sports",
-      status: "completed",
-      registrationLink: "",//"//docs.google.com/forms/d/e/1FAIpQLSeXby1i3IEAkQ_Bwghwhhdta_wWkqOkW8QgPV115EB-zymLuw/viewform?fbclid=PAQ0xDSwMf3W5leHRuA2FlbQIxMQABpwdVwkOE2EuDYUUad9Onh7ImjFZZHnGI2OvBMHtpeA1weRqpCBSMbAHZ-U8c_aem_r0Kjj4GrsSMO3NqI_0wNEg",
-      contactPerson: {
-        name: "Krrish Jain, Aryan Singh Rajawat,Nishika",
-        role: "Club Head",
-        phone: "+91 9871029692,+91 8130571824,+91 96507 94379",
-        email: ""
-      },
-      prizes: [""],
-      rules: [
-        "Eligibility: Boys and Girls : 1st Year only ",
-        "Equipment: Players must bring their own shoes and be in proper kit.",
-      ],
-      schedule: [
-        
-      ]
+    id: 101,
+    title: "Chess (Coed)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    description: "Fierce Falcons Sports Society is organizing Chess Trials for both Boys and Girls.",
+    fullDescription: "Welcome to the Chess Trials Registration – GTB4CEC. This event is open to both Boys and Girls who wish to represent the college in chess competitions. The selection will be based on strategic thinking, game control, and match performance.",
+    highlights: ["Boys & Girls Category", "Strategy Based Selection"],
+    image: "/images/chess.avif",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/qok4nhdUMW1EC66h7",
+    contactPerson: {
+      name: "Himanshu Adhikari",
+      role: "Club Head",
+      phone: "918860043724",
+      email: ""
     },
-    {
-      id: 3,
-      title: "Power Lifting",
-      date: "3 September 2025",
-      time: "10:30 AM onwards",
-      location: "Basement of GTBIT Gym ",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "Welcome to the Powerlifting  Trials Registration – GTB4CEC",
-      fullDescription: "Welcome to the Powerlifting Trials Registration – GTB4CEC This form is to register for the upcoming Powerlifting Trials for both Boys and Girls. Please fill in the correct details to confirm your participation",
-      highlights: [],
-      image: "/images/eventpowerlifting.jpg",
-      category: "Traditional Sports",
-      status: "completed",
-      registrationLink: "",//docs.google.com/forms/d/e/1FAIpQLSffIvGh-VZTSW18k_0RrgiL3C9YgssMes5jLoAijBKx2DluHA/viewform?usp=sharing&ouid=111369235058581072528",
-      contactPerson: {
-        name: "Sneha, Garv Malhotra",
-        role: "Club Head",
-        phone: "+91 8595568784,+91 9315655865",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-        "Eligibility: Boys and Girls (All Years)",
-        "Equipment: Participants must bring their own gym attire and lifting belt (if required)",
-      ],
-      schedule: [
-        
-      ]
+  },
+
+  {
+    id: 102,
+    title: "Arm Wrestling (Boys)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Medal className="w-8 h-8 text-green-500" />,
+    description: "Arm Wrestling Trials for Boys to test strength and determination.",
+    fullDescription: "The Fierce Falcons Sports Society presents Arm Wrestling Trials (Boys). Participants will be selected based on strength, technique, and discipline. Ensure proper sports attire and report on time.",
+    highlights: ["Boys Category", "Strength & Technique"],
+    image: "/images/armwrestling.avif",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/jwUi3shBybSAHMnv8",
+    contactPerson: {
+      name: "Himanshu Adhikari",
+      role: "Club Head",
+      phone: "918860043724",
+      email: ""
     },
-    {
-      id: 4,
-      title: "Tug Of War",
-      date: "3 September 2025",
-      time: "2:00 pM",
-      location: "Ground In Front Of College",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "The Fierce Falcons sports society is organizing Tug Of Wars Trials for all boys and Girls ",
-      fullDescription: "The Fierce Falcons sports society is organizing Tug of war Trials  for all boys and girls.",
-      highlights: [],
-      image: "/images/eventtugofwar.jpg",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSd-eIhMGmGNANVM9G6mPRhNOrzMYQhuWyxtJ8-Cr4gqCwLJuQ/viewform?fbclid=PAQ0xDSwMf3YJleHRuA2FlbQIxMQABpx6vXNyUL8SOMrTzRtIYfV0Zs8XeLzS8XiqrgWWt2FTk-2AR8TGc_t82eSPL_aem_Qw5uxDLFOp_vDOTLyT_hZg",
-      contactPerson: {
-        name: "Sneha Aggarwal, Riya Sehgal",
-        role: "Club Head",
-        phone: "+919315655865,+91 8178847585  ",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-        
-      ],
-      schedule: [
-        
-      ]
+  },
+
+  {
+    id: 103,
+    title: "Basketball (Boys)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Hari Nagar Sports Complex",
+    icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    description: "Intra 5v5",
+    fullDescription: "Welcome to the Basketball Trials",
+    highlights: ["Boys & Girls", "Team Selection"],
+    image: "/images/eventbasketball.jpg",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/Kin7Z7KQKCRwMDot9",
+    contactPerson: {
+      name: "Krrish Jain, Aryan Singh Rajawat, Nishika",
+      role: "Club Head",
+      phone: "+91 9871029692,+91 8130571824,+91 9650794379",
+      email: ""
     },
+  },
+  {
+    id: 103,
+    title: "Basketball (Girls)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Hari Nagar Sports Complex",
+    icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    description: "Intra 3v3",
+    fullDescription: "Welcome to the Basketball Trials",
+    highlights: ["Boys & Girls", "Team Selection"],
+    image: "/images/eventbasketball.jpg",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/22PgEmaJdwsff7wQ7",
+    contactPerson: {
+      name: "Krrish Jain, Aryan Singh Rajawat, Nishika",
+      role: "Club Head",
+      phone: "+91 9871029692,+91 8130571824,+91 9650794379",
+      email: ""
+    },
+  },
+
+  {
+    id: 104,
+    title: "Volleyball",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    description: "Volleyball Trials for Boys and Girls.",
+    fullDescription: "The Volleyball Trials aim to select skilled players with strong coordination and teamwork. Open for both Boys and Girls. Participants must report on time in proper sports kit.",
+    highlights: ["Team Event", "Skill-Based Selection"],
+    image: "/images/volley.avif",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/PAGUdNGXAzVVvWNN6",
+    contactPerson: {
+      name: "Pushkar Tehlan, Piyush Negi, Ankit Dubey",
+      role: "Club Head",
+      phone: "91 9643322672, 91 9868653366, 9315239325",
+      email: ""
+    },
+  },
+
+  {
+    id: 105,
+    title: "Badminton Doubles (Boys)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    description: "Badminton Doubles Trials for Boys.",
+    fullDescription: "Badminton Doubles Trials (Boys) will evaluate coordination, teamwork, reflexes, and game strategy. Participants must bring their own racket.",
+    highlights: ["Boys Category", "Doubles Format"],
+    image: "/images/badmintonshit.jpg",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/1Bbbo8jUCqoAoxB79",
+    contactPerson: {
+      name: "Harsh Kumar",
+      role: "Club Head",
+      phone: "9896024684",
+      email: ""
+    },
+  },
+
+  {
+    id: 106,
+    title: "Badminton Singles (Girls)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    description: "Badminton Singles Trials for Girls.",
+    fullDescription: "Badminton Singles Trials (Girls) will focus on agility, precision, and match performance. Bring your own racket and report in sports attire.",
+    highlights: ["Girls Category", "Singles Format"],
+    image: "/images/badmintonshit.jpg",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/RBipgbsMDAZmpFWx9",
+    contactPerson: {
+      name: "Harsh Kumar",
+      role: "Club Head",
+      phone: "9896024684",
+      email: ""
+    },
+  },
+
+  {
+    id: 107,
+    title: "Athletics – 60m (Boys & Girls)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Calendar className="w-8 h-8 text-red-500" />,
+    description: "60 Meter Sprint Trials for Boys and Girls.",
+    fullDescription: "Athletics Trials (60m Sprint) are open for both Boys and Girls. Selection will be purely based on timing and sprint performance.",
+    highlights: ["60m Sprint", "Performance Based"],
+    image: "/images/athletic.jpg",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/xfhuUXpqtEUKQJR26",
+    contactPerson: {
+      name: "Himanshu Adhikari, Diksha Giri Basel",
+      role: "Club Head",
+      phone: "918860043724, 6002343611",
+      email: ""
+    },
+  },
+
+  {
+    id: 108,
+    title: "Tug of War (Coed)",
+    date: "23 February 2026",
+    time: "To Be Announced Soon",
+    location: "Guru Harikishan School",
+    icon: <Users className="w-8 h-8 text-blue-500" />,
+    description: "Tug of War Trials for Boys and Girls.",
+    fullDescription: "Tug of War Trials focus on teamwork, strength, and coordination. Open for both Boys and Girls. Team discipline is mandatory.",
+    highlights: ["Team Strength", "Boys & Girls"],
+    image: "/images/eventtugofwar.jpg",
+    category: "Traditional Sports",
+    status: "ongoing",
+    registrationLink: "https://forms.gle/Dj8KbTSiWnkQMPwG7",
+    contactPerson: {
+      name: "Sneha Aggarwal, Riya Sehgal",
+      role: "Club Head",
+      phone: "+91 9315655865,+91 8178847585",
+      email: ""
+    },
+  },
     {
-      id: 5,
+      id: 7,
       title: "Football",
-      date: "8 September 2025",
-      time: "2:00 PM",
+      date: "23 February 2026",
+      time: "To be announced soon...",
       location: " Guru Harkishan Public School (Maps link will be shared on match day)  ",
       icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "Fierce Falcon is organizing Football trials for first year boys and girls",
-      fullDescription: "Welcome to the Football Trials Registration – GTB4CEC This form is to register for the upcoming Football Trials for both firt year Boys and Girls. Please fill in the correct details to confirm your participation",
+      description: "Intra Week 2026",
+      fullDescription: "Register now for the Intra-College Football Tournament! Showcase your skills, join your college team, and compete with classmates for glory on the field. Don’t miss your chance to be part of this exciting football event — sign up today! ⚽",
       highlights: [],
       image: "/images/football.avif",
       category: "Traditional Sports",
       status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/13kRLsyLu-7gn5c7rhLscWxiDnN0s9ZxlGKQA6nBmBTs/edit",
+      registrationLink: "https://forms.gle/sp1bpg7D7RGT2DTT9",
       contactPerson: {
         name: "Rijul Upadhaya,Paras Singh",
         role: "Club Head",
@@ -178,64 +281,36 @@ const Events = () => {
         
       ]
     },
-    {
-      id: 6,
-      title: "Yoga",
-      date: "8 September 2025",
-      time: "10:00 AM - 1:00 PM",
-      location: "R1 MMS BLOCK ",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "Welcome to the Yoga Registration – GTB4CEC",
-      fullDescription: "The Fierce Falcons sports society is organizing Yoga Trials  for all boys and girls.",
-      highlights: [],
-      image: "/images/yoga.avif",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/1Dn3VEoz29Fkp_q971kPcn1-RlhuNDsIKeMq7THKLNOI/viewform?edit_requested=true",
-      contactPerson: {
-        name: "Bhavika  Paul,Himanshu Adhikari",
-        role: "Club Head,Club President",
-        phone: "+91 9999604946,918860043724",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-       " Selection will be based purely on skill and performance in the trials. Past experience  is collected only for record purposes. All players must report to the venue on time in proper attire with yoga mat (if available).",
-      ],
-      schedule: [
+    // {
+    //   id: 8,
+    //   title: "Yoga",
+    //   date: "8 September 2025",
+    //   time: "10:00 AM - 1:00 PM",
+    //   location: "R1 MMS BLOCK ",
+    //   icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    //   description: "Welcome to the Yoga Registration – GTB4CEC",
+    //   fullDescription: "The Fierce Falcons sports society is organizing Yoga Trials  for all boys and girls.",
+    //   highlights: [],
+    //   image: "/images/yoga.avif",
+    //   category: "Traditional Sports",
+    //   status: "ongoing",
+    //   registrationLink: "https://docs.google.com/forms/d/1Dn3VEoz29Fkp_q971kPcn1-RlhuNDsIKeMq7THKLNOI/viewform?edit_requested=true",
+    //   contactPerson: {
+    //     name: "Bhavika  Paul,Himanshu Adhikari",
+    //     role: "Club Head,Club President",
+    //     phone: "+91 9999604946,918860043724",
+    //     email: ""
+    //   },
+    //   prizes: [],
+    //   rules: [
+    //    " Selection will be based purely on skill and performance in the trials. Past experience  is collected only for record purposes. All players must report to the venue on time in proper attire with yoga mat (if available).",
+    //   ],
+    //   schedule: [
         
-      ]
-    },
+    //   ]
+    // },
     {
-      id: 7,
-      title: "Volleyball",
-      date: "9 September 2025",
-      time: "11:00 pm - 1:00 pm",
-      location: "GTB4CEC Ground  ",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "The Fierce Falcon is organizintg Volleyball trials for girls and boys",
-      fullDescription: "Welcome to the Volleyball Trials Registration – GTB4CEC This form is to register for the upcoming Volleyball Trials for both Boys and Girls. Please fill in the correct details to confirm your participation",
-      highlights: [],
-      image: "/images/volley.avif",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/1hoWdVVf9zC1MmvwryJTeN_aB9ykAWMIWLO1xVwH2kN8/viewform?edit_requested=true",
-      contactPerson: {
-        name: "Pushkar Tehlan,Piyush Negi,Ankit Dubey",
-        role: "Club Head",
-        phone: "91 96433 22672,91 98686 53366,9315239325",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-        
-      ],
-      schedule: [
-        
-      ]
-    },
-    {
-      id: 8,
+      id: 9,
       title: "Tennis",
       date: "To be revealed soon",
       time: "To be revealed soon",
@@ -247,7 +322,7 @@ const Events = () => {
       image: "/images/tennis.jpg",
       category: "Traditional Sports",
       status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/1kcy9HMPLPfrIaQCszDBEGFdI2ga34NPccX2kkoq0oMU/viewform?edit_requested=true",
+      registrationLink: "",
       contactPerson: {
         name: "",
         role: "Club Head",
@@ -263,7 +338,7 @@ const Events = () => {
       ]
     },
     {
-      id: 9,
+      id: 10,
       title: "Table Tennis",
       date: "10 September 2025",
       time: "10:30 AM onwards",
@@ -275,7 +350,7 @@ const Events = () => {
       image: "/images/tt.avif",
       category: "Traditional Sports",
       status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/11MxgKk8g0q_p8js0_nw0XRsHaJJd3fZZ2qZKEvnXpAU/viewform?edit_requested=true",
+      registrationLink: "",
       contactPerson: {
         name: "Aditya Saraswat,Janshi",
         role: "Club Head",
@@ -290,127 +365,72 @@ const Events = () => {
         
       ]
     },
-    {
-      id: 10,
-      title: "Kabaddi",
-      date: "10 September 2025",
-      time: "2:00 PM",
-      location: "Park Infront of College",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "The Fierce Falcons sports society is organizing Kabadi Trials for all girls and boys!",
-      fullDescription: "This form is to register for the upcoming Kabaddi Trials 2025. Please fill in the correct details to confirm your participation.  ",
-      highlights: [],
-      image: "/images/eventkabaddi.jpg",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/13dtjprGvPozqfxV8ZFQTyBIjLUyiNySI9oyBrev0k3c/edit",
-      contactPerson: {
-        name: "Gitesh Chaudhary, Sneha Agarwal",
-        role: "Club Head",
-        phone: "+918448560788,+91 93156 55865",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-        "Eligibility: All Year Students (Boys & Girls)",
-       " Weight Criteria: Participants must weigh below 80–85 kg"
-      ],
-      schedule: [
+    // {
+    //   id: 11,
+    //   title: "Kabaddi",
+    //   date: "10 September 2025",
+    //   time: "2:00 PM",
+    //   location: "Park Infront of College",
+    //   icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    //   description: "The Fierce Falcons sports society is organizing Kabadi Trials for all girls and boys!",
+    //   fullDescription: "This form is to register for the upcoming Kabaddi Trials 2025. Please fill in the correct details to confirm your participation.  ",
+    //   highlights: [],
+    //   image: "/images/eventkabaddi.jpg",
+    //   category: "Traditional Sports",
+    //   status: "ongoing",
+    //   registrationLink: "https://docs.google.com/forms/d/13dtjprGvPozqfxV8ZFQTyBIjLUyiNySI9oyBrev0k3c/edit",
+    //   contactPerson: {
+    //     name: "Gitesh Chaudhary, Sneha Agarwal",
+    //     role: "Club Head",
+    //     phone: "+918448560788,+91 93156 55865",
+    //     email: ""
+    //   },
+    //   prizes: [],
+    //   rules: [
+    //     "Eligibility: All Year Students (Boys & Girls)",
+    //    " Weight Criteria: Participants must weigh below 80–85 kg"
+    //   ],
+    //   schedule: [
         
-      ]
-    },
-    {
-      id: 11,
-      title: "Kho-Kho Trials",
-      date: "11 September 2025",
-      time: "10:00 AM onwards",
-      location: "Guru Harkishan Public School",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "register for the upcoming KHO-KHO Trials 2025 for both Boys & Girls. ",
-      fullDescription: "register for the upcoming KHO-KHO Trials 2025 for both Boys & Girls. ",
-      highlights: [],
-      image: "/images/kho-kho.jpg",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/1__A8AcqpRmVQgwKD0pThNJzgOQY8ryhqwLt6mW6wcGc/viewform?edit_requested=true",
-      contactPerson: {
-        name: "Himanshu Adhikari,Lakshita Bhatt,Saloni Nauriyal",
-        role: "Club Head",
-        phone: "918860043724,918368153056 ",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-        "Selection will be based purely on skill and performance in the trials. Past experience  is collected only for record purposes. All players must report to the venue on time in proper."
-      ],
-      schedule: [
+    //   ]
+    // },
+    // {
+    //   id: 13,
+    //   title: "Kho-Kho",
+    //   date: "6 September 2025",
+    //   time: "10:30 AM onwards",
+    //   location: "RKGIT College, Ghaziabad",
+    //   icon: <Trophy className="w-8 h-8 text-yellow-500" />,
+    //   description: "The RKGIT College is organizintg Kho-kho trials for girls and boys",
+    //   fullDescription: "",
+    //   highlights: [],
+    //   image: "/images/kho-kho.jpg",
+    //   category: "Traditional Sports",
+    //   status: "ongoing",
+    //   registrationLink: "",
+    //   contactPerson: {
+    //     name: "Himanshu Adhikari,Lakshita Bhatt,Saloni Nauriyal",
+    //     role: "Club Head",
+    //     phone: "918860043724,918368153056 ",
+    //     email: ""
+    //   },
+    //   prizes: [],
+    //   rules: [
+    //     " Registration Fee:",
+    //     "• Boys Team – ₹1500",
+    //     " • Girls Team – ₹1000",
+    //     " Each team must consist of 12 players only.",
+    //     "✅ All players must carry their college ID cards.",
+    //     "✅ Only students from the same college or college group are allowed.",
+    //     "❌ Outside campus players are strictly prohibited. If found, the entire team will be disqualified immediately.",
+    //    " ❌ Indisciplined teams will not be allowed to participate.",
+    //     "⏰ All team members must enter through the gate together before 9:00 AM."
+    //   ],
+    //   schedule: [
         
-      ]
-    },
-    {
-      id: 12,
-      title: "Kho-Kho",
-      date: "6 September 2025",
-      time: "10:30 AM onwards",
-      location: "RKGIT College, Ghaziabad",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "The RKGIT College is organizintg Kho-kho trials for girls and boys",
-      fullDescription: "",
-      highlights: [],
-      image: "/images/kho-kho.jpg",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "",
-      contactPerson: {
-        name: "Himanshu Adhikari,Lakshita Bhatt,Saloni Nauriyal",
-        role: "Club Head",
-        phone: "918860043724,918368153056 ",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-        " Registration Fee:",
-        "• Boys Team – ₹1500",
-        " • Girls Team – ₹1000",
-        " Each team must consist of 12 players only.",
-        "✅ All players must carry their college ID cards.",
-        "✅ Only students from the same college or college group are allowed.",
-        "❌ Outside campus players are strictly prohibited. If found, the entire team will be disqualified immediately.",
-       " ❌ Indisciplined teams will not be allowed to participate.",
-        "⏰ All team members must enter through the gate together before 9:00 AM."
-      ],
-      schedule: [
-        
-      ]
-    },
-    {
-      id: 13,
-      title: "Athletics",
-      date: "12 September 2025",
-      time: "10:30 AM onwards",
-      location: "TO BE REVEALED SOON ",
-      icon: <Trophy className="w-8 h-8 text-yellow-500" />,
-      description: "The Fierce Falcon is organizintg Athletics trials for girls and boys",
-      fullDescription: "Welcome to the Athletics Trials Registration – GTB4CEC This form is to register for the upcoming Athletics Trials for both Boys and Girls. Please fill in the correct details to confirm your participation",
-      highlights: [],
-      image: "/images/athletic.jpg",
-      category: "Traditional Sports",
-      status: "ongoing",
-      registrationLink: "https://docs.google.com/forms/d/1S8-2lrLl7ghm7DjE2kR8c63hom86BdvfVvjVLyZORsM/viewform?edit_requested=true",
-      contactPerson: {
-        name: "Himanshu Adhikari,Diksha Giri Basel",
-        role: "Club Head",
-        phone: "918860043724, 6002343611",
-        email: ""
-      },
-      prizes: [],
-      rules: [
-        "Selection will be based purely on skill and performance in the trials. Past experience  is collected only for record purposes. All players must report to the venue on time in proper."
-      ],
-      schedule: [
-        
-      ]
-    },
+    //   ]
+    // },
+    
     {
       id: 14,
       title: "IPU Sports Meet 2025",
