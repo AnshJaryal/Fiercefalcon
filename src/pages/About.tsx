@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Instagram, MessageCircle, Youtube  } from 'lucide-react';
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
 
 function AboutUs() {
   return (

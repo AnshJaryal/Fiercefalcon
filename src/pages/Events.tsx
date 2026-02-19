@@ -36,6 +36,59 @@ const Events = () => {
 
   const events: Event[] = [
     {
+  id: 109,
+  title: "Intra Carrom (Boys & Girls)",
+  date: "23 February 2026",
+  time: "To Be Announced Soon",
+  location: "GTBIT Campus",
+  icon: <Star className="w-8 h-8 text-purple-500" />,
+  description: "Intra College Carrom Tournament for Boys and Girls.",
+  fullDescription: "The Intra Carrom Tournament is organized to promote indoor sporting talent within the college. Open for both Boys and Girls, this competition will test precision, control, and strategic gameplay. Participants will compete in knockout rounds, and selection will be based purely on match performance.",
+  highlights: ["Indoor Tournament", "Knockout Format", "Open for All Years"],
+  image: "/images/91.jpg",
+  category: "Intra-College",
+  status: "ongoing",
+  registrationLink: "https://docs.google.com/forms/d/13HT_fo64ymTaza3CbMbuBNyO8gFKr3U90RugeNbsJ74/edit?usp=drivesdk",
+  contactPerson: {
+    name: "Himanshu Adhikari",
+    role: "Club Head",
+    phone: "918860043724",
+    email: ""
+  },
+  rules: [
+    "Open for all year students (Boys & Girls)",
+    "Matches will follow standard carrom rules",
+    "Participants must report 30 minutes before match time"
+  ]
+},
+
+{
+  id: 110,
+  title: "Standing Broad Jump (Boys & Girls)",
+  date: "23 February 2026",
+  time: "To Be Announced Soon",
+  location: "GTBIT Campus",
+  icon: <Calendar className="w-8 h-8 text-red-500" />,
+  description: "Standing Broad Jump event to test explosive power and athletic ability.",
+  fullDescription: "The Standing Broad Jump event is designed to measure lower body strength and explosive power. Open for both Boys and Girls, participants will be given multiple attempts, and the longest valid jump will be recorded as the final score. Proper sports attire is mandatory.",
+  highlights: ["Performance Based", "Power & Strength Test", "Open Category"],
+  image: "/images/athletic.jpg",
+  category: "Traditional Sports",
+  status: "ongoing",
+  registrationLink: "https://docs.google.com/forms/d/1ZHXTFoNuff2a_tiD2A-oiv_nK4GSSc0U995DKwuCqQM/edit?usp=drivesdk",
+  contactPerson: {
+    name: "Himanshu Adhikari, Diksha Giri Basel",
+    role: "Club Head",
+    phone: "918860043724, 6002343611",
+    email: ""
+  },
+  rules: [
+    "Open for Boys & Girls",
+    "Best of three attempts will be counted",
+    "No stepping beyond take-off line allowed"
+  ]
+},
+    {
     id: 101,
     title: "Cricket ",
     date: "23 February 2026",
