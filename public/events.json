@@ -1,0 +1,518 @@
+[
+  {
+    "id": 109,
+    "title": "Intra Carrom (Boys & Girls)",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "BVS Block GTB4cec",
+    "icon": "star",
+    "description": "🎯🔥 Fierce Falcons Carrom Tournament is Here! 🔥🎯",
+    "fullDescription": "Get ready to show your precision, focus, and smooth strikes as we bring you an exciting Carrom Tournament! Step up to the board and compete your way to the next round.",
+    "highlights": ["Indoor Tournament", "Knockout Format", "Open for All Years"],
+    "image": "/images/91.jpg",
+    "category": "Intra-College",
+    "status": "ongoing",
+    "registrationLink": "https://docs.google.com/forms/d/13HT_fo64ymTaza3CbMbuBNyO8gFKr3U90RugeNbsJ74/edit?usp=drivesdk",
+    "contactPerson": {
+      "name": "Himanshu Adhikari",
+      "role": "Club Head",
+      "phone": "918860043724",
+      "email": ""
+    },
+    "rules": [
+      "Open for all year students (Boys & Girls)",
+      "Matches will follow standard carrom rules",
+      "Participants must report 30 minutes before match time"
+    ]
+  },
+  {
+    "id": 110,
+    "title": "Standing Broad Jump (Boys & Girls)",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harkishan School",
+    "icon": "calendar",
+    "description": "🏃‍♂️🔥 Fierce Falcons Standing Broad Jump Competition is Here! 🔥🏃‍♂️",
+    "fullDescription": "get ready to test your explosive strength and balance in the Standing Broad Jump Event! No run-ups — just pure power and technique from a standing position.",
+    "highlights": ["Performance Based", "Power & Strength Test", "Open Category"],
+    "image": "/images/athletic.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://docs.google.com/forms/d/1ZHXTFoNuff2a_tiD2A-oiv_nK4GSSc0U995DKwuCqQM/edit?usp=drivesdk",
+    "contactPerson": {
+      "name": "Himanshu Adhikari, Diksha Giri Basel",
+      "role": "Club Head",
+      "phone": "918860043724, 6002343611",
+      "email": ""
+    },
+    "rules": [
+      "Open for Boys & Girls",
+      "Best of three attempts will be counted",
+      "No stepping beyond take-off line allowed"
+    ]
+  },
+  {
+    "id": 101,
+    "title": "Cricket",
+    "date": "24th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "trophy",
+    "description": "🏏🔥 Fierce Falcons Cricket Tournament is Here! 🔥🏏",
+    "fullDescription": "Get ready to bat, bowl, and field as we bring you an action-packed 8v8 Cricket Tournament! Form your team and showcase your skills on the pitch!",
+    "highlights": ["To be Realeased Soon"],
+    "image": "/images/crick.avif",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/P1KgdFDkdUbMMJVr5",
+    "contactPerson": {
+      "name": "Ayush Gupta, Dhruv Rajput",
+      "role": "Club Head",
+      "phone": "8527592740 or 8287500959",
+      "email": ""
+    }
+  },
+  {
+    "id": 101,
+    "title": "Chess (Coed)",
+    "date": "23 February 2026",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "trophy",
+    "description": "♟️🔥 Fierce Falcons Chess (Mixed) Tournament is Here! ♟️🔥",
+    "fullDescription": "Get ready to test your strategy, patience, and mind in the Fierce Falcons Chess Tournament! Plan your moves carefully and outplay your opponents to claim victory.",
+    "highlights": ["Boys & Girls Category", "Strategy Based Selection"],
+    "image": "/images/chess.avif",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/qok4nhdUMW1EC66h7",
+    "contactPerson": {
+      "name": "Vinayak",
+      "role": "Club Head",
+      "phone": "917982922136",
+      "email": ""
+    }
+  },
+  {
+    "id": 102,
+    "title": "Intra Arm Wrestling",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "medal",
+    "description": "💪🔥 Fierce Falcons Arm Wrestling Tournament is Here! 💪",
+    "fullDescription": "Step up to the table and test your strength as we bring you an intense Men’s Arm Wrestling Tournament! Compete against the strongest and fight your way to victory.",
+    "highlights": ["Boys Category", "Strength & Technique"],
+    "image": "/images/armwrestling.avif",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://docs.google.com/forms/d/1duozkyzTh-JoDNpk_RYoERK6dSXjqCVECiubyOI1KNs/viewform?edit_requested=true",
+    "contactPerson": {
+      "name": "Himanshu Adhikari",
+      "role": "Club Head",
+      "phone": "918860043724",
+      "email": ""
+    }
+  },
+  {
+    "id": 103,
+    "title": "Basketball (Boys)",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Hari Nagar Sports Complex",
+    "icon": "trophy",
+    "description": "🏀🔥 Fierce Falcons Basketball Tournament is Here! 🔥🏀",
+    "fullDescription": "Get ready to bring the energy to the court as we present an exciting Boys Basketball Tournament!",
+    "highlights": ["Boys & Girls", "Team Selection"],
+    "image": "/images/eventbasketball.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/Kin7Z7KQKCRwMDot9",
+    "contactPerson": {
+      "name": "Krrish Jain, Aryan Singh Rajawat, Nishika",
+      "role": "Club Head",
+      "phone": "+91 9871029692, +91 8130571824, +91 9650794379",
+      "email": ""
+    }
+  },
+  {
+    "id": 103,
+    "title": "Basketball (Girls)",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Hari Nagar Sports Complex",
+    "icon": "trophy",
+    "description": "🏀🔥 Fierce Falcons Basketball Tournament is Here! 🔥🏀",
+    "fullDescription": "Get ready to bring the energy to the court as we present an exciting Girls 3v3 Half-Court Basketball Tournament!",
+    "highlights": ["Boys & Girls", "Team Selection"],
+    "image": "/images/eventbasketball.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/22PgEmaJdwsff7wQ7",
+    "contactPerson": {
+      "name": "Krrish Jain, Aryan Singh Rajawat, Nishika",
+      "role": "Club Head",
+      "phone": "+91 9871029692, +91 8130571824, +91 9650794379",
+      "email": ""
+    }
+  },
+  {
+    "id": 104,
+    "title": "Volleyball",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "trophy",
+    "description": "🏐🔥 Fierce Falcons Volleyball Tournament is Here! 🔥🏐",
+    "fullDescription": "Get ready to spike, block, and rally as we bring you an exciting Volleyball Knockout Tournament!",
+    "highlights": ["Team Event", "Skill-Based Selection"],
+    "image": "/images/volley.avif",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/PAGUdNGXAzVVvWNN6",
+    "contactPerson": {
+      "name": "Pushkar Tehlan, Piyush Negi, Ankit Dubey",
+      "role": "Club Head",
+      "phone": "91 9643322672, 91 9868653366, 9315239325",
+      "email": ""
+    }
+  },
+  {
+    "id": 105,
+    "title": "Badminton Doubles (Boys)",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "trophy",
+    "description": "🏸🔥 Fierce Falcons Badminton Tournament is Here! 🔥🏸",
+    "fullDescription": "Get ready to smash, rally, and dominate as we bring you an exciting Badminton Doubles Tournament!",
+    "highlights": ["Boys Category", "Doubles Format"],
+    "image": "/images/badmintonshit.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/1Bbbo8jUCqoAoxB79",
+    "contactPerson": {
+      "name": "Harsh Kumar & Shashank Dhyani",
+      "role": "Club Head",
+      "phone": "9896024684 & 8851512343",
+      "email": ""
+    }
+  },
+  {
+    "id": 106,
+    "title": "Badminton Singles (Girls)",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "trophy",
+    "description": "🏸🔥 Fierce Falcons Badminton Tournament is Here! 🔥🏸",
+    "fullDescription": "Get ready to smash, rally, and dominate as we bring you an exciting Badminton Singles Tournament!",
+    "highlights": ["Girls Category", "Singles Format"],
+    "image": "/images/badmintonshit.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/RBipgbsMDAZmpFWx9",
+    "contactPerson": {
+      "name": "Harsh Kumar & Shashank Dhyani",
+      "role": "Club Head",
+      "phone": "9896024684 & 8851512343",
+      "email": ""
+    }
+  },
+  {
+    "id": 107,
+    "title": "Athletics – 100m (Boys & Girls)",
+    "date": "26th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "calendar",
+    "description": "🏃‍♂️🔥 Fierce Falcons 100M Dash is Here! 🔥🏃‍♀️",
+    "fullDescription": "Get ready to explode off the blocks and race to victory in our thrilling 100 Metre Dash!",
+    "highlights": ["100m Sprint", "Performance Based"],
+    "image": "/images/athletic.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/xfhuUXpqtEUKQJR26",
+    "contactPerson": {
+      "name": "Abhi Rawat, Diksha Giri Basel",
+      "role": "Club Head",
+      "phone": "917982603881, 6002343611",
+      "email": ""
+    }
+  },
+  {
+    "id": 108,
+    "title": "Tug of War (Coed)",
+    "date": "25th February Onwards",
+    "time": "To Be Announced Soon",
+    "location": "Guru Harikishan School",
+    "icon": "users",
+    "description": "💪🔥 Fierce Falcons Tug of War Tournament is Here! 🔥💪",
+    "fullDescription": "Get ready to test your strength, teamwork, and determination as we bring you an exciting Tug of War Tournament!",
+    "highlights": ["Team Strength", "Boys & Girls"],
+    "image": "/images/eventtugofwar.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://docs.google.com/forms/d/e/1FAIpQLSe6l3E1qv2fD3KPna613syryX2URlEcV0-Q6zpQ62Ot2NjUeQ/viewform",
+    "contactPerson": {
+      "name": "Sneha Aggarwal, Riya Sehgal",
+      "role": "Club Head",
+      "phone": "+91 9315655865, +91 8178847585",
+      "email": ""
+    }
+  },
+  {
+    "id": 10,
+    "title": "Intra Table Tennis",
+    "date": "Starting from 25th February",
+    "time": "To be revealed soon",
+    "location": "MMS Block",
+    "icon": "trophy",
+    "description": "🏓🔥 Fierce Falcons Table Tennis Tournament is Here! 🔥🏓",
+    "fullDescription": "Get ready for fast rallies, sharp reflexes, and exciting matches in the Knockout Tournament!",
+    "highlights": [],
+    "image": "/images/tt.avif",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://docs.google.com/forms/d/1LE-K2scseV_mQr3yKtOXxJ-0D3-FEFJPJNzzRSV5cBM/viewform",
+    "contactPerson": {
+      "name": "Aditya Saraswat, Janshi",
+      "role": "Club Head",
+      "phone": "91 81305 06388, 87509 63078",
+      "email": ""
+    },
+    "rules": [
+      "Qualifiers: 1 Set – 15 Points",
+      "Semi-Finals: Best of 3 Sets – 11 Points Each",
+      "Final: Best of 3 Sets – 11 Points Each"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Football",
+    "date": "23 February 2026",
+    "time": "To be announced soon...",
+    "location": "Guru Harkishan Public School",
+    "icon": "trophy",
+    "description": "Intra Week 2026",
+    "fullDescription": "Register now for the Intra-College Football Tournament! Showcase your skills and compete for glory.",
+    "highlights": [],
+    "image": "/images/football.avif",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "https://forms.gle/sp1bpg7D7RGT2DTT9",
+    "contactPerson": {
+      "name": "Rijul Upadhaya, Paras Singh",
+      "role": "Club Head",
+      "phone": "+91 7838908363, +91 8810455921",
+      "email": ""
+    },
+    "rules": [
+      "Eligibility: Men (1st Year only) and Women (all years)."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Tennis",
+    "date": "To be revealed soon",
+    "time": "To be revealed soon",
+    "location": "To be revealed soon",
+    "icon": "trophy",
+    "description": "The Fierce Falcon is organizing Tennis trials for girls and boys",
+    "fullDescription": "Welcome to the Tennis Trials Registration – GTB4CEC. Please fill in the correct details to confirm participation.",
+    "highlights": [],
+    "image": "/images/tennis.jpg",
+    "category": "Traditional Sports",
+    "status": "ongoing",
+    "registrationLink": "",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "Club Head",
+      "phone": "",
+      "email": ""
+    }
+  },
+  {
+    "id": 14,
+    "title": "IPU Sports Meet 2025",
+    "date": "To Be Revealed",
+    "time": "TBA",
+    "location": "TBA",
+    "icon": "trophy",
+    "description": "A grand inter-university sports competition featuring over 30+ colleges.",
+    "fullDescription": "The IPU Sports Meet 2025 is set to be the most spectacular inter-university sports competition of the year.",
+    "highlights": ["500+ participants", "15+ sports categories", "30 participating colleges"],
+    "image": "/images/comingsoon.jpg",
+    "category": "Inter-University",
+    "status": "upcoming",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    },
+    "prizes": ["Overall Championship Trophy", "Individual Event Medals"]
+  },
+  {
+    "id": 15,
+    "title": "Intra Sports Week 2026",
+    "date": "To Be Revealed...",
+    "time": "TBA",
+    "location": "GTBIT Campus",
+    "icon": "users",
+    "description": "A week-long celebration of sports featuring intense departmental competitions.",
+    "fullDescription": "The Intra Sports Week 2026 is our annual celebration of sporting excellence within the GTBIT community.",
+    "highlights": ["Inter-department rivalry", "7 days of competition"],
+    "image": "/images/comingsoon.jpg",
+    "category": "Intra-College",
+    "status": "upcoming",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    },
+    "prizes": ["Departmental Trophy", "Individual Championships"]
+  },
+  {
+    "id": 16,
+    "title": "Aahvaan DTU",
+    "date": "April 11, 2025",
+    "time": "8:00 AM - 8:00 PM",
+    "location": "Delhi Technological University",
+    "icon": "trophy",
+    "description": "Sports competition at DTU featuring multiple disciplines.",
+    "fullDescription": "Aahvaan DTU is one of Delhi's premier inter-college sports festivals.",
+    "highlights": ["25+ colleges", "Multiple sports"],
+    "image": "/images/aahvaan.png",
+    "category": "Inter-College",
+    "status": "upcoming",
+    "registrationLink": "https://dtu.ac.in/aahvaan2025",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    }
+  },
+  {
+    "id": 17,
+    "title": "Dr. Bharat Ram Inter College Sports Meet (LSR) 2025",
+    "date": "March 24, 2025",
+    "time": "9:00 AM - 6:00 PM",
+    "location": "Lady Shri Ram College for Women",
+    "icon": "trophy",
+    "description": "A comprehensive inter-college sports meet at LSR.",
+    "fullDescription": "Named after the visionary educationist Dr. Bharat Ram, this sports meet promotes holistic education and physical excellence.",
+    "highlights": ["25+ colleges", "Multiple sports"],
+    "image": "/images/bharatram.png",
+    "category": "Inter-College",
+    "status": "completed",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    }
+  },
+  {
+    "id": 18,
+    "title": "Akhilesh Das Inter Tournament 2025 (Football)",
+    "date": "March 5-10, 2025",
+    "time": "Morning & Evening Sessions",
+    "location": "Football Grounds",
+    "icon": "medal",
+    "description": "A prestigious football tournament honoring the legacy of Akhilesh Das.",
+    "fullDescription": "The Akhilesh Das Inter Tournament is a prestigious football championship attracting teams from across the country.",
+    "highlights": ["16 team tournament", "Knockout format"],
+    "image": "/images/akhileshdas.png",
+    "category": "Football",
+    "status": "completed",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    }
+  },
+  {
+    "id": 19,
+    "title": "Athleema 2025 (Kho-Kho)",
+    "date": "April 1-3, 2025",
+    "time": "8:00 AM - 7:00 PM",
+    "location": "Traditional Sports Complex",
+    "icon": "calendar",
+    "description": "A tournament celebrating the traditional sport of Kho-Kho.",
+    "fullDescription": "Athleema 2025 is a unique sporting event dedicated entirely to Kho-Kho, one of India's most cherished traditional sports.",
+    "highlights": ["12 teams", "Traditional focus"],
+    "image": "/images/athelema.png",
+    "category": "Traditional Sports",
+    "status": "completed",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    }
+  },
+  {
+    "id": 20,
+    "title": "Intra Sports Week 2025",
+    "date": "February 15-21, 2025",
+    "time": "TBA",
+    "location": "GTBIT Campus",
+    "icon": "users",
+    "description": "Week-long sporting event featuring record participation from all departments.",
+    "fullDescription": "Intra Sports Week 2025 marked a new chapter in GTBIT's history with unprecedented participation.",
+    "highlights": ["5+ departments", "New sports categories"],
+    "image": "/images/sportweek.jpg",
+    "category": "Intra-College",
+    "status": "completed",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    }
+  },
+  {
+    "id": 21,
+    "title": "IPU Sports Meet 2024",
+    "date": "November 10-15, 2024",
+    "time": "Full Day Events",
+    "location": "Multiple IPU Campuses",
+    "icon": "trophy",
+    "description": "The latest edition of the prestigious inter-university meet.",
+    "fullDescription": "IPU Sports Meet 2024 was a landmark event featuring the largest participation in history.",
+    "highlights": ["600+ participants", "35 colleges"],
+    "image": "/images/ipu2024.jpeg",
+    "category": "Inter-University",
+    "status": "completed",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    }
+  },
+  {
+    "id": 22,
+    "title": "GTBIT Silver Jubilee 2024",
+    "date": "January 25-27, 2024",
+    "time": "Three Day Celebration",
+    "location": "GTBIT Campus",
+    "icon": "star",
+    "description": "Celebrating 25 years of excellence with a spectacular sports carnival.",
+    "fullDescription": "A historic milestone commemorating 25 years of commitment to education and sports.",
+    "highlights": ["Exhibition matches", "Alumni participation"],
+    "image": "/images/GTBITJUBLEE.jpg",
+    "category": "Institution Celebration",
+    "status": "completed",
+    "contactPerson": {
+      "name": "TBA",
+      "role": "",
+      "phone": "",
+      "email": ""
+    }
+  }
+]
